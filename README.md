@@ -46,3 +46,8 @@ LinearLayout 简单直观、适合规则排列，配合权重可实现比例分�
 TableLayout 适合行列对齐的表格类信息展示；
 ConstraintLayout 功能最强，通过约束关系可在扁平层级下实现复杂界面，是实际开发中的首选。
 同时熟悉了layout_weight 、gravity 、constraintXxx_toYyyOf 等常用属性，加深了对"0dp 在权重和约束中表示按比例分配空间"这一用法的理解，为后续 Android 应用开发打下了布局基础。
+<img width="191" height="583" alt="image" src="https://github.com/user-attachments/assets/dbabbeb2-52a1-456d-a7da-24fa251169f9" />
+<img width="178" height="531" alt="image" src="https://github.com/user-attachments/assets/57406a8f-f78f-4984-b314-bed981918e93" />
+<img width="191" height="574" alt="image" src="https://github.com/user-attachments/assets/704e8495-ee4f-4c0e-b685-a44550046978" />
+<img width="203" height="578" alt="image" src="https://github.com/user-attachments/assets/dee50f37-55af-4b0f-9d3b-cbf076bbbeaa" />
+<img width="181" height="580" alt="image" src="https://github.com/user-attachments/assets/05512000-03c6-4b30-93ef-a4ec90b1ab46" />
